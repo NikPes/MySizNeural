@@ -1,0 +1,25 @@
+/*.img_overlay > ul{*/
+/*    background: rgba(0,0,0,0.8);*/
+/*    border-radius: 20px;*/
+/*    !*overflow: hidden;*!*/
+/*    position: fixed;*/
+/*    !*top: 15px;*!*/
+/*    width: calc(100% - 20px);*/
+/*    z-index:9;*/
+/*}*/
+
+.info_working{
+    width: calc(100% - 20px);
+    /*top: 100px;*/
+    top: calc(100% - 200px);
+    position: fixed;
+    z-index:0;
+    height: 180px;
+    border-radius: 5px;
+    /*margin: -15px 0 0 0;*/
+    background: rgba(255,255,255,.9);
+    /*background: #fff;*/
+    /*background: -moz-linear-gradient(#fff, #999);*/
+    /*background: -webkit-linear-gradient(#fff, #999);*/
+    /*background: -o-linear-gradient(#fff, #999);*/
+}

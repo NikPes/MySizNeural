@@ -1,0 +1,181 @@
+{% extends 'base.html' %}
+
+{% block infoSheet %}
+    <link id="nameSheet" data-sheet="working_courses">
+
+{% endblock %}
+
+{% block title %}
+    Кабинет
+{% endblock %}
+
+{% block nav %}
+
+    <li><a style="cursor: pointer" class="down">Дополнительно</a>
+        <ul class="submenu">
+            <li>
+                <a href="{{url_for('training_courses.training_courses_show')}}">Обучающие курсы</a>
+            </li>
+        </ul>
+    </li>
+
+    <li><a style="cursor: pointer" class="down">Действие</a>
+        <ul class="submenu">
+            <li>
+                <a class="link_refresh_courses" style="cursor: pointer">Обновить список стандартной обученности</a>
+            </li>
+        </ul>
+    </li>
+
+    <li><a style="cursor: pointer" class="down">Импорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <form method="post" enctype="multipart/form-data">
+                    <input class="button_import_working_courses" name="file" type="file" style="display: none" accept=".xls, .xlsx">
+                <a class="link_import_working_courses" style="cursor: pointer">Импорт обученности</a>
+                </form>
+            </li>
+        </ul>
+    </li>
+
+    <li><a style="cursor: pointer" class="down">Экспорт Excel</a>
+        <ul class="submenu">
+             <li>
+                <a class="link_export_working_courses" style="cursor: pointer">Заявка на обучение в следующем году</a>
+            </li>
+        </ul>
+    </li>
+    <li class="exit">
+        <ul>
+            <li>
+                <a href="{{ url_for('login.un_login') }}">Выход</a>
+            </li>
+        </ul>
+    </li>
+{% endblock %}
+
+{% block body %}
+    <div class="working_courses_grid">url_calculate_refresh_courses
+        <input id="url_get_head_name" type="hidden" value="{{ url_for('working_courses.get_head_name') }}">
+        <input id="url_get_data_list" type="hidden" value="{{ url_for('working_courses.get_data_list') }}">
+        <input id="url_action_courses" type="hidden" value="{{ url_for('working_courses.action_courses') }}">
+        <input id="url_send_file_courses" type="hidden" value="{{ url_for('working_courses.import_courses') }}">
+        <input id="url_export_courses" type="hidden" value="{{ url_for('working_courses.export_courses') }}">
+        <input id="url_progress" type="hidden" value="{{ url_for('working_courses.progress_bar') }}">
+{#        <input id="url_get_info_to_add" type="hidden" value="{{ url_for('training_courses.get_info_to_add') }}">#}
+{#        <input id="url_new_record" type="hidden" value="{{ url_for('training_courses.new_records') }}">#}
+{#        <input id="url_get_record_to_edit" type="hidden" value="{{ url_for('training_courses.get_to_edit') }}">#}
+{#        <input id="url_edit_record" type="hidden" value="{{ url_for('training_courses.edit_record') }}">#}
+{#        <input id="url_info_delete_record" type="hidden" value="{{ url_for('training_courses.info_delete_record') }}">#}
+{#        <input id="url_delete_record" type="hidden" value="{{ url_for('training_courses.delete_record') }}">#}
+{#        <input id="url_send_file_div" type="hidden" value="{{ url_for('root.import_div') }}">#}
+{#        <input id="url_send_file_siz" type="hidden" value="{{ url_for('root.import_siz') }}">#}
+{#        <input id="url_send_file_tab" type="hidden" value="{{ url_for('root.import_tab') }}">#}
+{#        <input id="url_send_file_list_inst" type="hidden" value="{{ url_for('root.import_list_instruction') }}">#}
+{#        <input id="url_send_file_activity" type="hidden" value="{{ url_for('root.import_activity') }}">#}
+{#        <input id="url_progress" type="hidden" value="{{ url_for('root.progress_root') }}">#}
+{#        <input id="url_export_excel" type="hidden" value="{{ url_for('root.export_excel') }}">#}
+
+        <div class="tab_1">
+{#            <p id="test"></p>#}
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab_2">
+<!--            <p id="test"></p>-->
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Выбрать+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab_3">
+<!--            <p id="test"></p>-->
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,121 @@
+.topmenu > li {
+    /*position: initial;*/
+    padding: 0;
+    margin: 0 0 0 25px;
+    opacity: initial;
+    display: inline-block;
+    position: relative;
+}
+.topmenu > li > a {
+    position: relative;
+    padding: 10px 15px;
+    font-family: 'FRANKLIN GOTHIC MEDIUM', cursive;
+    font-size: 1.5em;
+    line-height: 1;
+    letter-spacing: 3px;
+}
+.topmenu > li > a:before {
+    content: "";
+    position: absolute;
+    z-index: 5;
+    left: 50%;
+    top: 90%;
+    width: 10px;
+    height: 10px;
+    background: rgba(255,255,255,.5);
+    border-radius: 50%;
+    transform: translate(-50%, 20px);
+    opacity: 0;
+    transition: .3s;
+}
+.topmenu li:hover a:before {
+    transform: translate(-80%, 0);
+    opacity: 1;
+}
+.topmenu a:hover {
+    color: rgba(255,255,255, 1);
+    -moz-text-shadow: 0 0 20px #eeeeee, 0 0 22px #dcffff, 0 0 24px #dcf7ff, 0 0 26px #b8f5ff, 0 0 28px #ff4da6, 0 0 30px #ff4da6, 0 0 32px #ff4da6;
+    -webkit-text-shadow: 0 0 20px #eeeeee, 0 0 22px #dcffff, 0 0 24px #dcf7ff, 0 0 26px #b8f5ff, 0 0 28px #ff4da6, 0 0 30px #ff4da6, 0 0 32px #ff4da6;
+    -o-text-shadow: 0 0 20px #eeeeee, 0 0 22px #dcffff, 0 0 24px #dcf7ff, 0 0 26px #b8f5ff, 0 0 28px #ff4da6, 0 0 30px #ff4da6, 0 0 32px #ff4da6;
+    text-shadow: 0 0 20px #ffffff, 0 0 22px #aaebff, 0 0 24px #afdcff, 0 0 26px #aac9ff, 0 0 28px #ff4da6, 0 0 30px #ff4da6, 0 0 32px #ff4da6;
+}
+.submenu {
+    position: absolute;
+    z-index: 4;
+    left: 50%;
+    top: 100%;
+    width: 150px;
+    margin-top: 5px;
+    background: rgba(10, 13, 17, 0.8);
+    border-radius: 5px;
+    box-shadow: 0 0 30px rgba(0,0,0,.8);
+    box-sizing: border-box;
+    visibility: hidden;
+    opacity: 0;
+    transform: translate(-50%, 20px);
+    transition: .3s;
+}
+.topmenu > li:hover .submenu {
+    visibility: visible;
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+.submenu a {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: 1px;
+    padding: 5px 10px;
+    transition: .3s linear;
+}
+.submenu a:hover {
+    color: rgba(255,255,255, 1);
+    -moz-text-shadow: 0 0 14px #ffffff, 0 0 16px #dcffff, 0 0 18px #dcf7ff, 0 0 20px #b8f5ff, 0 0 22px #ff4da6, 0 0 24px #ff4da6, 0 0 26px #ff4da6;
+    -webkit-text-shadow: 0 0 14px #ffffff, 0 0 16px #dcffff, 0 0 18px #dcf7ff, 0 0 20px #b8f5ff, 0 0 22px #ff4da6, 0 0 24px #ff4da6, 0 0 26px #ff4da6;
+    -o-text-shadow: 0 0 14px #ffffff, 0 0 16px #c0fffd, 0 0 18px #dcf7ff, 0 0 20px #b8f5ff, 0 0 22px #ff4da6, 0 0 24px #ff4da6, 0 0 26px #ff4da6;
+    text-shadow: 0 0 14px #ffffff, 0 0 16px #aaebff, 0 0 18px #afdcff, 0 0 20px #aac9ff, 0 0 22px #ff4da6, 0 0 24px #ff4da6, 0 0 26px #ff4da6;
+}
+
+.main_nav nav {
+    text-align: left;
+    width: 100%;
+    padding: -10px;
+}
+
+.main_nav nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main_nav nav a {
+    text-decoration: none;
+    display: block;
+    color: rgba(160, 160, 160, 1);
+}
+
+li.exit {
+    padding: 10px 25px;
+    float: right;
+    font-family: 'FRANKLIN GOTHIC MEDIUM', cursive;
+    font-size: 1.5em;
+    color: #aaa;
+    cursor: pointer;
+}
+.button {
+    color: #aaa;
+    cursor: pointer;
+    vertical-align: middle;
+    margin-top: 4px;
+}
+
+.img_overlay > ul{
+    background: rgba(0,0,0,0.8);
+    border-radius: 20px;
+    /*overflow: hidden;*/
+    position: fixed;
+    /*top: 15px;*/
+    width: calc(100% - 20px);
+    z-index:9;
+}
+

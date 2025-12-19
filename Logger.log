@@ -1,0 +1,52 @@
+2024-01-11T17:17:25.170888+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T17:17:25.195692+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:22:07.136249+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:22:07.166514+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:22:07.179453+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:25:30.114484+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:25:30.135597+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:25:30.149372+0400 ERROR wrong received nameTableInBase: 
+2024-01-11T16:28:58.653211+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:28:58.667845+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:28:58.837752+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:28:58.854941+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:30:18.520003+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:30:18.536264+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:38:23.065572+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:38:23.082079+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:39:57.642661+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:39:57.660299+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:39:58.751406+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:39:58.768177+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:41:01.206179+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:41:01.222585+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:41:01.411996+0400 ERROR get_data_list examination_working_views: 
+2024-01-11T16:41:01.428935+0400 ERROR get_data_list examination_working_views: 
+2024-01-12T22:42:41.897857+0400 ERROR new_records examination_working_views: 
+2024-01-12T22:43:56.487108+0400 ERROR new_records examination_working_views: 
+2024-01-13T17:56:56.533042+0400 ERROR get_info_to_add examination_working_views: 
+2024-01-13T17:57:51.492540+0400 ERROR get_info_to_add examination_working_views: 
+2024-01-15T23:29:19.355265+0400 ERROR wrong get to edit: 
+2024-03-11T13:11:37.700298+0400 ERROR info_delete_record programme_views: 
+2024-03-11T13:11:45.390772+0400 ERROR delete_record programme_views: 
+2025-02-21T15:10:56.918427+0400 ERROR get_head_name risks_views: 
+2025-02-21T15:10:56.921145+0400 ERROR get_data_list risks_views: 
+2025-02-21T15:12:15.806182+0400 ERROR get_head_name risks_views: 
+2025-02-21T15:13:50.365189+0400 ERROR get_head_name risks_views: 
+2025-02-21T15:15:31.459773+0400 ERROR get_head_name risks_views: 
+2025-02-21T16:36:19.623180+0400 ERROR info_delete_record risks_views error: RisksList
+2025-02-21T16:57:19.688786+0400 ERROR get_head_name risks_views: 
+2025-02-21T16:57:23.462328+0400 ERROR get_data_list risks_views: 
+2025-02-21T16:57:25.287952+0400 ERROR get_data_list risks_views: 
+2025-02-21T16:57:25.850912+0400 ERROR get_data_list risks_views: 
+2025-08-05T22:47:53.691837+0400 ERROR get_data_list risks_views: 
+2025-08-05T22:47:53.948560+0400 ERROR get_data_list risks_views: 
+2025-08-06T11:11:38.630090+0400 ERROR get_info_to_add risks_views: 
+2025-08-08T23:01:55.350243+0400 ERROR info_delete_record risks_views error: CardRisksListEvent
+2025-08-09T20:22:37.295883+0400 ERROR work_risks_file risks_views error: 
+2025-08-21T19:38:09.730068+0400 ERROR edit_record risks_views: MemberCommissionRisk
+2025-11-17T08:33:28.963579+0400 ERROR info_delete_record programme_views: 
+2025-11-17T08:33:30.928544+0400 ERROR delete_record programme_views: 
+2025-11-17T08:33:46.240566+0400 ERROR info_delete_record programme_views: 
+2025-11-17T08:33:48.108108+0400 ERROR delete_record programme_views: 
+2025-12-03T10:17:42.359406+0400 ERROR delete_record isolate_views: 

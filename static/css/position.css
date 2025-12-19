@@ -1,0 +1,383 @@
+.examination_working_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content;
+    grid-template-areas: "g g g g"
+                         "a a a a"
+                         "b b b b"
+                         "c c d d";
+}
+
+.risks_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content;
+    grid-template-areas: "g g g g"
+                         "a b c c"
+                         "d d d d"
+                         "e f f h";
+}
+
+.training_courses_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content;
+    grid-template-areas: "g g g"
+                         "a a a"
+                         "b b c";
+}
+
+.working_courses_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content;
+    grid-template-areas: "g g g"
+                         "a b b"
+                         "c c c";
+}
+
+.fixtures_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 3fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a c c"
+                         "b c c"
+                         "d d d";
+}
+
+.manufacture_factory_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 2fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a b"
+                         "c c c"
+                         "d d d";
+}
+
+.admission_order_config_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 1fr 2fr 4fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a a"
+                         "b b c"
+                         "d d d";
+}
+
+.admission_order_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 3fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a b"
+                         "a a c"
+                         "d d d";
+}
+
+.company_contractor_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 4fr;
+    grid-template-rows: 40px min-content;
+    grid-template-areas: "g g"
+                         "a b"
+                         "c d"
+                         "e e";
+}
+
+.isolate_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 3fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a c c"
+                         "b c c"
+                         "d d d";
+}
+
+.programme_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content min-content min-content min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a b b"
+                         "c b b"
+                         "d b b"
+                         "e e e"
+                         "f f f";
+}
+
+.programme_learning_cfg_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a b"
+                         "c c d"
+                         "d b b";
+}
+
+.programme_learning_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a b"
+                         "c c d";
+}
+
+.instruction_theme_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content;
+    grid-template-areas: "g g g"
+                         "a a b";
+}
+
+.instruction_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 3fr 3fr;
+    grid-template-rows: 40px min-content min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a a"
+                         "b b b"
+                         "c c c"
+                         "d e e";
+}
+
+.instruction_registration_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 3fr 3fr;
+    grid-template-rows: 40px min-content min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a a"
+                         "b b b";
+}
+
+.certificate_siz_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 2fr 2fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a a";
+}
+
+.replace_siz_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 3fr 2fr 2fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a b b";
+}
+
+
+.subject_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 2fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a b b";
+}
+
+.division_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 2fr 2fr 3fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a b"
+                         "c c d";
+}
+
+.root_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a a"
+                         "a a a";
+}
+
+.working_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 40px min-content min-content 200px;
+    grid-template-areas: "g g g"
+                         "a a b"
+                         "a a c";
+}
+
+.siz_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 0.8fr 1fr 1fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a b b"
+                         "a c c";
+}
+
+.in_ikar_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 0.8fr 0.5fr 1fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a b b"
+                         "c c c";
+}
+
+.neural_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 0.7fr 1fr 1fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a b b"
+                         "a b b";
+}
+
+.downloads_grid {
+    opacity: 0.9;
+    display: grid;
+    grid-gap: 5px;
+    width: 100%;
+    height: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 40px min-content 1fr;
+    grid-template-areas: "g g g"
+                         "a a a"
+                         "a a a";
+}
+
+.tab_1 {
+    grid-area: a;
+    padding: 1em;
+}
+
+.tab_2 {
+    grid-area: b;
+    padding: 1em;
+}
+
+.tab_3 {
+    grid-area: c;
+    padding: 1em;
+}
+
+.tab_4 {
+    grid-area: d;
+    padding: 1em;
+}
+
+.tab_5 {
+    grid-area: e;
+    padding: 1em;
+}
+
+.tab_6 {
+    grid-area: f;
+    padding: 1em;
+}
+
+.tab_7 {
+    grid-area: h;
+    padding: 1em;
+}

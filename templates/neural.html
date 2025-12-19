@@ -1,0 +1,165 @@
+{% extends 'base.html' %}
+
+{% block infoSheet %}
+    <link id="nameSheet" data-sheet="neiro_network">
+
+{% endblock %}
+
+{% block title %}
+    Нейросеть
+{% endblock %}
+
+{% block nav %}
+
+    <li><a style="cursor: pointer" class="down">Дополнительно</a>
+        <ul class="submenu">
+            <li>
+                <a href="{{url_for('instruction_theme.instruction_theme_show')}}">Темы инструкций</a>
+            </li>
+            <li>
+                <a href="{{url_for('root.root')}}">root</a>
+            </li>
+            <li>
+                <a href="{{url_for('replace_siz.replace_siz_show')}}">Замещение СИЗ</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Работа с ИИ</a>
+        <ul class="submenu">
+            <li>
+                <a class="training_neural" style="cursor: pointer">Обучить сеть</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Импорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <a class="link_key_world" data-act="import" style="cursor: pointer">Обновить список ключевых слов</a>
+            </li>
+            <li>
+                <input class="button_key_world" data-act="" name="file" type="file" style="display: none" accept=".xls, .xlsx">
+                <a class="link_key_world" data-act="add" style="cursor: pointer">Дополнить список ключевых слов</a>
+            </li>
+            <li>
+                <a class="link_add_learn_neural" data-act="import" style="cursor: pointer">Обновить список соответствий для обучения</a>
+            </li>
+            <li>
+                <input class="button_add_learn_neural" data-act="" name="file" type="file" style="display: none" accept=".xls, .xlsx">
+                <a class="link_add_learn_neural" data-act="add" style="cursor: pointer">Дополнить список соответствий для обучения</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Экспорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <a class="link_export_key_neural" style="cursor: pointer">Список ключевых слов</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Очистка таблиц</a>
+        <ul class="submenu">
+            <li>
+                <a class="clear_neural_key_word" style="cursor: pointer">Очистить список ключевых слов</a>
+            </li>
+            <li>
+                <a class="clear_neural_mapping_learn" style="cursor: pointer">Очистить все соответствия</a>
+            </li>
+        </ul>
+    </li>
+    <li class="exit">
+        <ul>
+            <li>
+                <a href="{{ url_for('login.un_login') }}">Выход</a>
+            </li>
+        </ul>
+    </li>
+
+{% endblock %}
+
+{% block body %}
+
+    <div class="neural_grid">
+        <input id="url_get_record_to_edit" type="hidden" value="{{ url_for('neural.get_to_edit') }}">
+        <input id="url_edit_record" type="hidden" value="{{ url_for('neural.edit_record') }}">
+        <input id="url_info_delete_record" type="hidden" value="{{ url_for('neural.info_delete_record') }}">
+        <input id="url_delete_record" type="hidden" value="{{ url_for('neural.delete_record') }}">
+        <input id="url_get_head_name" type="hidden" value="{{ url_for('neural.get_head_name') }}">
+        <input id="url_get_data_list" type="hidden" value="{{ url_for('neural.get_data_list') }}">
+        <input id="url_get_info_to_add" type="hidden" value="{{ url_for('neural.get_info_to_add') }}">
+        <input id="url_new_record" type="hidden" value="{{ url_for('neural.new_records') }}">
+        <input id="url_progress_neural" type="hidden" value="{{ url_for('neural.progress') }}">
+        <input id="url_input_key_word" type="hidden" value="{{ url_for('neural.input_key_word') }}">
+        <input id="url_import_learn_neural" type="hidden" value="{{ url_for('neural.import_learn_neural') }}">
+        <input id="url_working_of_neural" type="hidden" value="{{ url_for('neural.working_of_neural') }}">
+        <input id="url_export_excel" type="hidden" value="{{ url_for('neural.export_excel') }}">
+        <input id="url_clear_neural" type="hidden" value="{{ url_for('neural.clear_neural') }}">
+
+        <!--          table №1            -->
+        <div class="tab_1">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+        <!--          table №2            -->
+        <div class="tab_2">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+    </div>
+{% endblock %}

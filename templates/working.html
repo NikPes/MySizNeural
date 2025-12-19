@@ -1,0 +1,185 @@
+{% extends 'base.html' %}
+
+{% block infoSheet %}
+    <link id="nameSheet" data-sheet="working">
+
+{% endblock %}
+
+{% block title %}
+    Подразделение
+{% endblock %}
+
+{% block nav %}
+    <li><a style="cursor: pointer" class="down">Дополнительно</a>
+        <ul class="submenu">
+            <li>
+                <a href="{{url_for('examination_working.examination_working_show')}}">Аттестация персонала</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Экспорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <a class="link_exp_inf_working" style="cursor: pointer">Экспорт информации о работниках</a>
+            </li>
+            <li>
+                <a class="link_exp_exam_date" style="cursor: pointer">Экспорт графика экзаменов</a>
+            </li>
+            <li>
+                <a class="link_exp_list_working" style="cursor: pointer">Экспорт списка работников</a>
+            </li>
+        </ul>
+    </li>
+    <li class="exit">
+        <ul>
+            <li>
+                <a href="{{url_for('login.un_login')}}">Выход</a>
+            </li>
+        </ul>
+    </li>
+{% endblock %}
+
+{% block body %}
+
+    <div class="working_grid">
+        <input id="url_get_record_to_edit" type="hidden" value="{{ url_for('working.get_to_edit') }}">
+        <input id="url_edit_record" type="hidden" value="{{ url_for('working.edit_record') }}">
+        <input id="url_info_delete_record" type="hidden" value="{{ url_for('working.info_delete_record') }}">
+        <input id="url_delete_record" type="hidden" value="{{ url_for('working.delete_record') }}">
+        <input id="url_get_data_list" type="hidden" value="{{ url_for('working.get_data_list') }}">
+        <input id="url_get_head_name" type="hidden" value="{{ url_for('working.get_head_name') }}">
+        <input id="url_get_info_head" type="hidden" value="{{ url_for('working.get_info_head') }}">
+        <input id="url_get_info" type="hidden" value="{{ url_for('working.get_info') }}">
+        <input id="url_get_info_to_add" type="hidden" value="{{ url_for('working.get_info_to_add') }}">
+        <input id="url_new_record" type="hidden" value="{{ url_for('working.new_records') }}">
+        <input id="url_drop_master_change" type="hidden" value="{{ url_for('working.drop_master_change') }}">
+        <input id="url_export_excel" type="hidden" value="{{ url_for('root.export_excel') }}">
+        <input id="url_export_working" type="hidden" value="{{ url_for('working.export_working') }}">
+
+        <!--          table №1            -->
+        <div class="tab_1">
+{#            <p id="test"></p>#}
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!--          table №2            -->
+        <div class="tab_2">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Выбрать+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!--          table №3            -->
+        <div class="tab_3">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Выбрать+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+
+        <!--          info table           -->
+            <div class="info_working" id="PlaceInfo">
+                <table style="width: 100%; font-size: 16px;">
+                    <thead >
+                        <tr>
+                            <th id="titleInfo">Данные работника:</th>
+                            <th id="titleInfoText" colspan="2" id='fio' style="color: blue"></th>
+                        </tr>
+                    </thead>
+                    <tbody id="bodyInfo">
+
+                    </tbody>
+                </table>
+
+            </div>
+            <div style="height: 20px;"></div>
+
+
+
+
+    </div>
+
+{% endblock %}

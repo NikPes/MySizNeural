@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html class="img_fon" lang="en">
+
+<head>
+    {% block infoSheet %}
+
+    {% endblock %}
+
+    <meta charset="UTF-8">
+    <link rel='icon' type="image/x-icon" href="{{ url_for('static', filename='png/ico.ico') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/nav_menu.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/table.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/position.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/modal.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/button.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/drop_down.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/info_bottom.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/progress_bar.css') }}">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/canvas.css') }}">
+    <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/jquery-3.4.1.js') }}"></script>
+    <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/underscore.js') }}"></script>
+    <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/modal_win.js') }}"></script>
+    <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/create_table.js') }}"></script>
+    <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script type="text/javascript" charset="utf-8" src="{{ url_for('static', filename='js/generate_nav_button.js') }}"></script>
+
+    <title>
+        {% block title %}
+
+        {% endblock %} | OT
+    </title>
+</head>
+
+<body>
+<form class="main_nav">
+    <nav class="img_overlay">
+        <ul class="topmenu">
+            <li><a style="cursor: pointer" class="down">Меню</a>
+                <ul class="submenu">
+                    {% for item in menu %}
+                        <li><a href="{{url_for(item.href) }}">{{ item.name }}</a></li>
+                    {% endfor %}
+                </ul>
+            </li>
+            {% block nav %}
+
+            {% endblock %}
+        </ul>
+    </nav>
+</form>
+{% block body %}
+
+{% endblock %}
+
+<div id="ModalWindow" class="prefix-Dialog" data-nameTableInBase="">
+    <div>
+        <h3 style="color: #23448c; text-align: center;" id="modal_title">Заголовок</h3>
+        <div id="modal_container" class="prefix-tabs">
+        </div>
+        <div id="modal_bottom" class="button_confirm" style="height: 10px">
+        </div>
+        <a class="prefix-close" title="Закрыть"></a>
+    </div>
+</div>
+{% block modal %}
+
+{% endblock %}
+
+</body>
+
+
+
+
+
+</html>

@@ -1,0 +1,216 @@
+{% extends 'base.html' %}
+
+{% block infoSheet %}
+    <link id="nameSheet" data-sheet="instruction">
+
+{% endblock %}
+
+{% block title %}
+    Инструкции
+{% endblock %}
+
+{% block nav %}
+    <li class="exit">
+        <ul>
+            <li>
+                <a href="{{ url_for('login.un_login') }}">Выход</a>
+            </li>
+        </ul>
+    </li><li><a style="cursor: pointer" class="down">Дополнительно</a>
+        <ul class="submenu">
+            <li>
+                <a href="{{url_for('programme_learning_cfg.programme_learning_cfg_show')}}">Привязка инструкций</a>
+            </li>
+            <li>
+                <a href="{{url_for('programme.programme_show')}}">Программы обучения</a>
+            </li>
+            <li>
+                <a href="{{url_for('instruction_registration.instruction_registration_show')}}">Учет инструкций</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Экспорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <a class="link_exp_enumeration_instruction" style="cursor: pointer">Создать перечень инструкций</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Правка</a>
+        <ul class="submenu">
+            <li>
+                <a class="link_edit_instruction" style="cursor: pointer">Сквозная правка</a>
+            </li>
+        </ul>
+    </li>
+{% endblock %}
+
+{% block body %}
+
+    <div class="instruction_grid">
+        <input id="url_get_record_to_edit" type="hidden" value="{{ url_for('instruction.get_to_edit') }}">
+        <input id="url_edit_record" type="hidden" value="{{ url_for('instruction.edit_record') }}">
+        <input id="url_info_delete_record" type="hidden" value="{{ url_for('instruction.info_delete_record') }}">
+        <input id="url_delete_record" type="hidden" value="{{ url_for('instruction.delete_record') }}">
+        <input id="url_get_data_list" type="hidden" value="{{ url_for('instruction.get_data_list') }}">
+        <input id="url_get_head_name" type="hidden" value="{{ url_for('instruction.get_head_name') }}">
+        <input id="url_get_info_to_add" type="hidden" value="{{ url_for('instruction.get_info_to_add') }}">
+        <input id="url_new_record" type="hidden" value="{{ url_for('instruction.new_records') }}">
+        <input id="url_list_export_instruction" type="hidden" value="{{ url_for('instruction.export_list_excel') }}">
+        <input id="url_edit_instruction" type="hidden" value="{{ url_for('instruction.edit_instruction') }}">
+
+        <!--          table №1            -->
+        <div class="tab_1">
+<!--            <p id="test">ghhhhh</p>-->
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a id="" style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <label>
+                                    <input type="text" value="" maxlength="128" placeholder="Найти...">
+                                </label>
+                            </div>
+                            <div class="form-actions">
+                                <label>
+                                    <input class="search">
+                                </label>
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!--          table №2            -->
+        <div class="tab_2">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <label>
+                                    <input type="text" value="" maxlength="128" placeholder="Найти...">
+                                </label>
+                            </div>
+                            <div class="form-actions">
+                                <label>
+                                    <input class="search">
+                                </label>
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="3" data-page="0">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!--          table №3            -->
+        <div class="tab_3">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <label>
+                                    <input type="text" value="" maxlength="128" placeholder="Найти...">
+                                </label>
+                            </div>
+                            <div class="form-actions">
+                                <label>
+                                    <input class="search">
+                                </label>
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="3" data-page="0">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!--          table №4            -->
+        <div class="tab_4">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <label>
+                                    <input type="text" value="" maxlength="128" placeholder="Найти...">
+                                </label>
+                            </div>
+                            <div class="form-actions">
+                                <label>
+                                    <input class="search">
+                                </label>
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="3" data-page="0">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+    </div>
+{% endblock %}

@@ -1,0 +1,183 @@
+{% extends 'base.html' %}
+
+{% block infoSheet %}
+    <link id="nameSheet" data-sheet="in_ikar">
+
+{% endblock %}
+
+{% block title %}
+    Подразделение
+{% endblock %}
+
+{% block nav %}
+    <li><a style="cursor: pointer" class="down">Дополнительно</a>
+        <ul class="submenu">
+            <li>
+                <a href="{{url_for('group_siz.group_siz_show')}}">Группы СИЗ</a>
+            </li>
+            <li>
+                <a href="{{url_for('certificate_siz.certificate_siz_show')}}">Сертификаты СИЗ</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Работа с ИИ</a>
+        <ul class="submenu">
+            <li>
+                <a class="recognize_siz" style="cursor: pointer">Распознать СИЗ</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Импорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <input class="button_import_ikar" name="file" type="file" style="display: none" accept=".xls, .xlsx">
+                <a class="link_import_ikar" style="cursor: pointer">Импорт СИЗ из ИКАР</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Экспорт Excel</a>
+        <ul class="submenu">
+            <li>
+                <a class="export_presence_siz" style="cursor: pointer">Наличие СИЗ у работников</a>
+            </li>
+            <li>
+                <a class="export_card_siz" style="cursor: pointer">Карточки СИЗ</a>
+            </li>
+            <li>
+                <a class="export_order_siz" style="cursor: pointer">Заявка СИЗ</a>
+            </li>
+            <li>
+                <input class="button_year_siz" name="file" type="file" style="display: none" accept=".xls, .xlsx">
+                <a class="export_year_siz" style="cursor: pointer">Годовая заявка</a>
+            </li>
+        </ul>
+    </li>
+    <li class="exit">
+        <ul>
+            <li>
+                <a href="{{ url_for('login.un_login') }}">Выход</a>
+            </li>
+        </ul>
+    </li>
+{% endblock %}
+
+{% block body %}
+
+    <div class="in_ikar_grid">
+        <input id="url_get_record_to_edit" type="hidden" value="{{ url_for('in_ikar.get_to_edit') }}">
+        <input id="url_edit_record" type="hidden" value="{{ url_for('in_ikar.edit_record') }}">
+        <input id="url_info_delete_record" type="hidden" value="{{ url_for('in_ikar.info_delete_record') }}">
+        <input id="url_delete_record" type="hidden" value="{{ url_for('in_ikar.delete_record') }}">
+        <input id="url_get_head_name" type="hidden" value="{{ url_for('in_ikar.get_head_name') }}">
+        <input id="url_get_data_list" type="hidden" value="{{ url_for('in_ikar.get_data_list') }}">
+        <input id="url_get_info_to_add" type="hidden" value="{{ url_for('in_ikar.get_info_to_add') }}">
+        <input id="url_new_record" type="hidden" value="{{ url_for('in_ikar.new_records') }}">
+        <input id="url_progress_neural" type="hidden" value="{{ url_for('neural.progress') }}">
+        <input id="url_import_ikar" type="hidden" value="{{ url_for('in_ikar.import_ikar') }}">
+        <input id="url_year_siz" type="hidden" value="{{ url_for('in_ikar.year_siz_file') }}">
+        <input id="url_export_excel" type="hidden" value="{{ url_for('in_ikar.export_excel') }}">
+        <input id="url_export_word" type="hidden" value="{{ url_for('in_ikar.export_word') }}">
+        <input id="url_progress_excel" type="hidden" value="{{ url_for('in_ikar.progress') }}">
+        <input id="url_working_of_neural" type="hidden" value="{{ url_for('neural.working_of_neural') }}">
+
+        <!--          table №1            -->
+        <div class="tab_1">
+             <p id="test"></p>
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+        <!--          table №2            -->
+        <div class="tab_2">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="3" data-page="0">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!--          table №3            -->
+        <div class="tab_3">
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+    </div>
+{% endblock %}

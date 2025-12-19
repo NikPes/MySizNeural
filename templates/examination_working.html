@@ -1,0 +1,178 @@
+{% extends 'base.html' %}
+
+{% block infoSheet %}
+    <link id="nameSheet" data-sheet="examination_working">
+
+{% endblock %}
+
+{% block title %}
+    Аттестация персонала
+{% endblock %}
+
+{% block nav %}
+    <li class="exit">
+        <ul>
+            <li>
+                <a href="{{ url_for('login.un_login') }}">Выход</a>
+            </li>
+        </ul>
+    </li>
+    <li><a style="cursor: pointer" class="down">Дополнительно</a>
+        <ul class="submenu">
+            <li>
+                <a href="{{url_for('working.working_show')}}">Список работников</a>
+            </li>
+        </ul>
+    </li>
+{% endblock %}
+
+{% block body %}
+
+    <div class="examination_working_grid">
+        <input id="url_get_head_name" type="hidden" value="{{ url_for('examination_working.get_head_name') }}">
+        <input id="url_get_data_list" type="hidden" value="{{ url_for('examination_working.get_data_list') }}">
+        <input id="url_get_info_to_add" type="hidden" value="{{ url_for('examination_working.get_info_to_add') }}">
+        <input id="url_new_record" type="hidden" value="{{ url_for('examination_working.new_records') }}">
+        <input id="url_get_record_to_edit" type="hidden" value="{{ url_for('certificate_siz.get_to_edit') }}">
+        <input id="url_edit_record" type="hidden" value="{{ url_for('certificate_siz.edit_record') }}">
+        <input id="url_info_delete_record" type="hidden" value="{{ url_for('group_siz.info_delete_record') }}">
+        <input id="url_delete_record" type="hidden" value="{{ url_for('group_siz.delete_record') }}">
+        <!--          table №1            -->
+        <div class="tab_1">
+<!--             <p id="test"></p>-->
+            <div class="table_blu">
+                <table style="width: 100%">
+                    <caption>
+                        <a style="cursor: pointer;" class="addButton">Добавить+</a>
+                        <form action="" method="post" class="search-block-form">
+                            <div class="form-item">
+                                <input type="text" value="" maxlength="128" placeholder="Найти...">
+                            </div>
+                            <div class="form-actions">
+                                <input class="search">
+                            </div>
+                        </form>
+                    </caption>
+                    <thead class="table_blu_thead">
+
+                    </thead>
+                    <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="0">
+                                <ul>
+
+                                </ul>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <div class="tab_2">
+    <!--             <p id="test"></p>-->
+              <div class="table_blu">
+                  <table style="width: 100%">
+                      <caption>
+<!--                            <a style="cursor: pointer;" class="addButton">Выбрать+</a>-->
+                          <form action="" method="post" class="search-block-form">
+                              <div class="form-item">
+                                  <input type="text" value="" maxlength="128" placeholder="Найти...">
+                              </div>
+                              <div class="form-actions">
+                                  <input class="search">
+                              </div>
+                          </form>
+                      </caption>
+                      <thead class="table_blu_thead">
+
+                      </thead>
+                      <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                      </tbody>
+                      <tfoot>
+                          <tr>
+                              <td colspan="0">
+                                  <ul>
+
+                                  </ul>
+                              </td>
+                          </tr>
+                      </tfoot>
+                  </table>
+              </div>
+          </div>
+
+        <div class="tab_3">
+    <!--             <p id="test"></p>-->
+              <div class="table_blu">
+                  <table style="width: 100%">
+                      <caption>
+                            <a style="cursor: pointer;" class="addButton">Выбрать+</a>
+                          <form action="" method="post" class="search-block-form">
+                              <div class="form-item">
+                                  <input type="text" value="" maxlength="128" placeholder="Найти...">
+                              </div>
+                              <div class="form-actions">
+                                  <input class="search">
+                              </div>
+                          </form>
+                      </caption>
+                      <thead class="table_blu_thead">
+
+                      </thead>
+                      <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                      </tbody>
+                      <tfoot>
+                          <tr>
+                              <td colspan="0">
+                                  <ul>
+
+                                  </ul>
+                              </td>
+                          </tr>
+                      </tfoot>
+                  </table>
+              </div>
+        </div>
+
+        <div class="tab_4">
+    <!--             <p id="test"></p>-->
+              <div class="table_blu">
+                  <table style="width: 100%">
+                      <caption>
+                            <a style="cursor: pointer;" class="addButton">Выбрать+</a>
+                          <form action="" method="post" class="search-block-form">
+                              <div class="form-item">
+                                  <input type="text" value="" maxlength="128" placeholder="Найти...">
+                              </div>
+                              <div class="form-actions">
+                                  <input class="search">
+                              </div>
+                          </form>
+                      </caption>
+                      <thead class="table_blu_thead">
+
+                      </thead>
+                      <tbody class="bodyTable" data-table="" data-counttable="" data-in_page="" data-page="">
+
+                      </tbody>
+                      <tfoot>
+                          <tr>
+                              <td colspan="0">
+                                  <ul>
+
+                                  </ul>
+                              </td>
+                          </tr>
+                      </tfoot>
+                  </table>
+              </div>
+        </div>
+
+    </div>
+{% endblock %}
